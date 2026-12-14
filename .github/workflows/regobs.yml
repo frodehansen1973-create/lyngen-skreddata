@@ -1,0 +1,33 @@
+name: Regobs Lyngen
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 4,5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: regobs
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Oslo time
+        id: clock
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(TZ=Europe/Oslo date +%H)" = 06 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Collect
+        if: steps.clock.outputs.run == 'true'
+        run: python3 fetch_regobs.py
+      - name: Save results
+        if: steps.clock.outputs.run == 'true'
+        run: |
+          git config user.name "regobs-bot"
+          git config user.email "regobs-bot@users.noreply.github.com"
+          git add regobs_data.json latest.json
+          git diff --cached --quiet || git commit -m "Update Regobs observations"
+          git push
