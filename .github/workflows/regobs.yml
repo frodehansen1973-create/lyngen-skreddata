@@ -20,6 +20,6 @@ jobs:
         run: |
           git config user.name "regobs-bot"
           git config user.email "regobs-bot@users.noreply.github.com"
-          git add regobs_data.json latest.json
+          git add regobs_data.json latest.json report_72h.json
           git diff --cached --quiet || git commit -m "Update Regobs observations"
           git push
