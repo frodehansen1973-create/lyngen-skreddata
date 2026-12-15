@@ -53,5 +53,40 @@ def main():
     Path("latest.json").write_text(json.dumps({k:v for k,v in out.items() if k not in ("observations","details")}|{"changed_observations":[details[k] for k in delta]}, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Retrieved {len(all_rows)} registrations; {len(delta)} new/updated; control 473885 OK")
 
+    # Rolling report window: observation, registration OR modification time.
+    cutoff = now - timedelta(hours=72)
+    recent = search(dict(query, FromDtObsTime=cutoff.isoformat(), ToDtObsTime=now.isoformat()))
+    recent.update(search(dict(query, FromDtChangeTime=cutoff.isoformat(), ToDtChangeTime=now.isoformat())))
+    # Include records newly registered in the window even if the observation is older.
+    def in_window(value):
+        if not value:
+            return False
+        stamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return cutoff <= stamp <= now
+    for rid, row in all_rows.items():
+        if any(in_window(row.get(k)) for k in ("DtObsTime", "DtRegTime", "DtChangeTime")):
+            recent[rid] = row
+    def compact(value):
+        if isinstance(value, list):
+            return [compact(v) for v in value]
+        if isinstance(value, dict):
+            return {k: compact(v) for k, v in value.items()
+                    if v is not None and k not in ("UrlFormats", "ExternalReferenceId", "AttachmentMimeType", "Photographer", "Copyright", "IsMainAttachment")}
+        return value
+    report_rows = []
+    for rid in sorted(recent):
+        detail = details.get(rid) or request("/Registration/"+rid+"/1")
+        if str(detail.get("RegId")) != rid:
+            raise ValueError("Report registration mismatch: "+rid)
+        row = compact(detail)
+        row["DtObsTime"] = detail.get("DtObsTime") or recent[rid].get("DtObsTime")
+        row["url"] = "https://regobs.no/registration/"+rid
+        report_rows.append(row)
+    report = {"source":out["source"], "regions":out["regions"], "fetched_at":now.isoformat(),
+              "window_start":cutoff.isoformat(), "window_hours":72, "count":len(report_rows),
+              "observations":report_rows}
+    Path("report_72h.json").write_text(json.dumps(report, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"72-hour report: {len(report_rows)} registrations")
+
 if __name__ == "__main__":
     main()
