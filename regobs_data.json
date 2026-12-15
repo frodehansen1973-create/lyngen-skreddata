@@ -6,54 +6,30 @@
     3010,
     3011
   ],
-  "fetched_at": "2026-12-15T07:57:24.526724+00:00",
-  "changes_since": "2026-12-14T13:18:10.151512+00:00",
+  "fetched_at": "2026-12-15T08:04:43.424652+00:00",
+  "changes_since": "2026-12-15T07:57:24.526724+00:00",
   "count": 216,
   "changed_ids": [
     "470744",
     "470749",
     "470906",
-    "470959",
-    "471208",
-    "471220",
-    "471262",
     "471274",
-    "471276",
     "471366",
     "471493",
     "471530",
-    "471533",
-    "471538",
-    "471644",
     "471648",
-    "471686",
     "471688",
     "471721",
     "471734",
     "471735",
     "471740",
-    "471751",
     "471790",
     "471849",
     "471920",
     "471927",
     "471956",
     "472075",
-    "472283",
-    "472860",
-    "473418",
-    "473623",
-    "473634",
-    "473640",
-    "473703",
-    "473713",
-    "473771",
-    "473831",
-    "473885",
-    "473900",
-    "474035",
-    "474074",
-    "474109"
+    "472283"
   ],
   "observations": [
     {
@@ -42671,7 +42647,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "3. des. I løpet av dagen"
+                  "value": "3. des. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -42694,7 +42670,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "3. des. I løpet av dagen"
+              "Value": "3. des. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -42837,8 +42813,8 @@
               "type": "FactSet",
               "facts": [
                 {
-                  "title": "Tester",
-                  "value": "1 test knyttet til snøprofilen"
+                  "title": "Eksposisjon",
+                  "value": "NØ"
                 }
               ]
             },
@@ -42867,12 +42843,6 @@
               "KindType": "Text",
               "Header": "Eksposisjon",
               "Value": "NØ"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Tester",
-              "Value": "1 test knyttet til snøprofilen"
             },
             {
               "Kind": 1,
@@ -44202,7 +44172,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "2. des. I løpet av dagen"
+                  "value": "2. des. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -44225,7 +44195,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "2. des. I løpet av dagen"
+              "Value": "2. des. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -44438,15 +44408,6 @@
               "type": "FactSet",
               "facts": [
                 {
-                  "title": "Tester",
-                  "value": "1 test knyttet til snøprofilen"
-                }
-              ]
-            },
-            {
-              "type": "FactSet",
-              "facts": [
-                {
                   "title": "Kommentar",
                   "value": "I leformasjon"
                 }
@@ -44483,12 +44444,6 @@
               "KindType": "Text",
               "Header": "Bratthet",
               "Value": "20°"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Tester",
-              "Value": "1 test knyttet til snøprofilen"
             },
             {
               "Kind": 1,
@@ -46286,7 +46241,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "1. des. I løpet av dagen"
+                  "value": "1. des. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -46309,7 +46264,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "1. des. I løpet av dagen"
+              "Value": "1. des. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -47664,7 +47619,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "1. des. I løpet av dagen"
+                  "value": "1. des. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -47678,7 +47633,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "1. des. I løpet av dagen"
+              "Value": "1. des. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -49005,7 +48960,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "1. des. I løpet av dagen"
+                  "value": "1. des. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -49019,7 +48974,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "1. des. I løpet av dagen"
+              "Value": "1. des. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -50696,7 +50651,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "30. nov. I løpet av dagen"
+                  "value": "30. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -50710,7 +50665,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "30. nov. I løpet av dagen"
+              "Value": "30. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -51936,7 +51891,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "30. nov. I løpet av dagen"
+                  "value": "30. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -51994,7 +51949,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "30. nov. I løpet av dagen"
+              "Value": "30. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -52973,7 +52928,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "29. nov. 0-6"
+                  "value": "29. nov. 0-6 (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -53022,7 +52977,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "29. nov. 0-6"
+              "Value": "29. nov. 0-6 (+01:00)"
             },
             {
               "Kind": 1,
@@ -54813,7 +54768,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "29. nov. I løpet av dagen"
+                  "value": "29. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -54836,7 +54791,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "29. nov. I løpet av dagen"
+              "Value": "29. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -56319,7 +56274,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "29. nov. I løpet av dagen"
+                  "value": "29. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -56333,7 +56288,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "29. nov. I løpet av dagen"
+              "Value": "29. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -57600,7 +57555,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "29. nov. I løpet av dagen"
+                  "value": "29. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -57614,7 +57569,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "29. nov. I løpet av dagen"
+              "Value": "29. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -59778,7 +59733,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "28. nov. I løpet av dagen"
+                  "value": "28. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -59801,7 +59756,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "28. nov. I løpet av dagen"
+              "Value": "28. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -62757,7 +62712,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "27. nov. I løpet av dagen"
+                  "value": "27. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -62780,7 +62735,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "27. nov. I løpet av dagen"
+              "Value": "27. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -65525,7 +65480,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "26. nov. I løpet av dagen"
+                  "value": "26. nov. I løpet av dagen (+01:00)"
                 }
               ]
             },
@@ -65544,7 +65499,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "26. nov. I løpet av dagen"
+              "Value": "26. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -67329,7 +67284,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "26. nov. 18-24"
+                  "value": "26. nov. 18-24 (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -67371,7 +67326,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "26. nov. 18-24"
+              "Value": "26. nov. 18-24 (+01:00)"
             },
             {
               "Kind": 1,
@@ -68054,7 +68009,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "24. nov. I løpet av dagen"
+                  "value": "24. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -68112,7 +68067,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "24. nov. I løpet av dagen"
+              "Value": "24. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -70786,7 +70741,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "23. nov. I løpet av dagen"
+                  "value": "23. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -70800,7 +70755,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "23. nov. I løpet av dagen"
+              "Value": "23. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -78143,7 +78098,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "10. nov. I løpet av dagen"
+                  "value": "10. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -78197,7 +78152,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "10. nov. I løpet av dagen"
+              "Value": "10. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -82168,7 +82123,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "14. nov. 18-24"
+                  "value": "14. nov. 18-24 (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -82186,7 +82141,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "14. nov. 18-24"
+              "Value": "14. nov. 18-24 (+01:00)"
             },
             {
               "Kind": 1,
@@ -82907,7 +82862,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "14. nov. I løpet av dagen"
+                  "value": "14. nov. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -82921,7 +82876,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "14. nov. I løpet av dagen"
+              "Value": "14. nov. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
