@@ -6,49 +6,585 @@
     3010,
     3011
   ],
-  "fetched_at": "2026-12-16T04:56:21.297049+00:00",
-  "changes_since": "2026-12-15T08:04:43.424652+00:00",
-  "count": 221,
+  "fetched_at": "2026-12-17T03:54:30.801629+00:00",
+  "changes_since": "2026-12-16T04:56:21.297049+00:00",
+  "count": 223,
   "changed_ids": [
-    "470744",
-    "470906",
-    "470928",
-    "470959",
-    "471143",
-    "471208",
-    "471276",
-    "471530",
-    "471533",
-    "471648",
-    "471721",
-    "471740",
-    "471790",
-    "471849",
-    "471920",
-    "471927",
-    "471956",
-    "472075",
+    "470749",
     "472283",
-    "472442",
-    "472575",
     "472579",
-    "472697",
     "472704",
     "472708",
     "472860",
+    "473133",
+    "473138",
     "473418",
-    "473703",
+    "473538",
+    "473623",
+    "473634",
+    "473640",
+    "473648",
+    "473655",
+    "473667",
     "473713",
     "473760",
     "473771",
+    "473885",
+    "473900",
+    "474035",
     "474074",
-    "474147",
-    "474166",
-    "474172",
-    "474174",
-    "474191"
+    "474258",
+    "474286"
   ],
   "observations": [
+    {
+      "RegId": 474258,
+      "ExternalReferenceId": "d4ca063f-a98c-46d3-8179-d40b1995d278",
+      "GeoHazardName": "Snø",
+      "DtRegTime": "2026-12-16T12:34:39+01:00",
+      "DtChangeTime": "2026-12-16T12:34:39+01:00",
+      "SourceName": "Ikke gitt",
+      "Observer": {
+        "NickName": "MariusAA",
+        "ObserverID": 58357,
+        "CompetenceLevelTID": 0,
+        "CompetenceLevelName": "Ukjent"
+      },
+      "ObsLocation": {
+        "ForecastRegionTID": 3010,
+        "ForecastRegionName": "Lyngen",
+        "Height": 703,
+        "MunicipalName": "Lyngen",
+        "MunicipalNo": "5536",
+        "CountryId": 578,
+        "CountryName": "Norge",
+        "UTMSourceName": "Klikk i kart i regObs-app",
+        "Title": "Lyngen / Lyngen",
+        "ObsLocationID": 304037,
+        "LocationName": null,
+        "LocationDescription": "Lyngen",
+        "Latitude": 69.82146750445685,
+        "Longitude": 20.113062858581532,
+        "UTMSourceTID": 35,
+        "Uncertainty": null
+      },
+      "Attachments": [
+        {
+          "AttachmentId": 546452,
+          "GeoHazardName": "Snø",
+          "RegistrationName": "Faretegn",
+          "UrlFormats": {
+            "Original": "https://api.regobs.no/Attachments/Original/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+            "Large": "https://api.regobs.no/Attachments/Large/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+            "Medium": "https://api.regobs.no/Attachments/Medium/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+            "Raw": "https://api.regobs.no/Attachments/Raw/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+            "Thumbnail": "https://api.regobs.no/Attachments/Thumbnail/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg"
+          },
+          "Url": "https://api.regobs.no/Attachments/Original/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+          "Photographer": null,
+          "Copyright": "MariusAA",
+          "Aspect": null,
+          "GeoHazardTID": 10,
+          "RegistrationTID": 13,
+          "Comment": null,
+          "AttachmentMimeType": "image/jpeg",
+          "IsMainAttachment": false
+        },
+        {
+          "AttachmentId": 546453,
+          "GeoHazardName": "Snø",
+          "RegistrationName": "Faretegn",
+          "UrlFormats": {
+            "Original": "https://api.regobs.no/Attachments/Original/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+            "Large": "https://api.regobs.no/Attachments/Large/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+            "Medium": "https://api.regobs.no/Attachments/Medium/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+            "Raw": "https://api.regobs.no/Attachments/Raw/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+            "Thumbnail": "https://api.regobs.no/Attachments/Thumbnail/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg"
+          },
+          "Url": "https://api.regobs.no/Attachments/Original/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+          "Photographer": null,
+          "Copyright": "MariusAA",
+          "Aspect": null,
+          "GeoHazardTID": 10,
+          "RegistrationTID": 13,
+          "Comment": null,
+          "AttachmentMimeType": "image/jpeg",
+          "IsMainAttachment": false
+        }
+      ],
+      "AvalancheActivityObs2": [],
+      "AvalancheEvalProblem2": [],
+      "AvalancheEvaluation3": null,
+      "AvalancheObs": null,
+      "CompressionTest": [],
+      "DangerObs": [
+        {
+          "GeoHazardName": "Snø",
+          "DangerSignName": "Skytende sprekker",
+          "GeoHazardTID": 10,
+          "DangerSignTID": 14,
+          "Comment": "Område: Generelt på fjellet. Beskrivelse: Veldig hardt generelt på hele veien opp mot Bjørndalstind."
+        }
+      ],
+      "GeneralObservation": {
+        "GeoHazardName": "Snø",
+        "Urls": [],
+        "GeoHazardTID": 10,
+        "ObsComment": "Gjennomslagsføre hele veien og veldig lokale lommer med mykere snø. Vanskelig og krevende skiføre. \nVinden har gjort det meste til har skare eller fokksnø.",
+        "ObsHeader": null,
+        "Comment": null
+      },
+      "IceCoverObs": null,
+      "IceThickness": null,
+      "Incident": null,
+      "LandSlideObs": null,
+      "SnowProfile2": null,
+      "SnowSurfaceObservation": null,
+      "WeatherObservation": null,
+      "WaterLevel2": null,
+      "DamageObs": [],
+      "Summaries": [
+        {
+          "RegistrationTID": 13,
+          "RegistrationName": "Faretegn",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Type",
+                  "value": "Skytende sprekker"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Område: Generelt på fjellet. Beskrivelse: Veldig hardt generelt på hele veien opp mot Bjørndalstind."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Type",
+              "Value": "Skytende sprekker"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Område: Generelt på fjellet. Beskrivelse: Veldig hardt generelt på hele veien opp mot Bjørndalstind."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 10,
+          "RegistrationName": "Notater",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Tekst",
+                  "value": "Gjennomslagsføre hele veien og veldig lokale lommer med mykere snø. Vanskelig og krevende skiføre. \nVinden har gjort det meste til har skare eller fokksnø."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Tekst",
+              "Value": "Gjennomslagsføre hele veien og veldig lokale lommer med mykere snø. Vanskelig og krevende skiføre. \nVinden har gjort det meste til har skare eller fokksnø."
+            }
+          ]
+        }
+      ],
+      "AttachmentSummaries": [
+        {
+          "RegistrationTID": 12,
+          "RegistrationName": "Bilde",
+          "AdaptiveElements": [],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Av",
+              "Value": "Faretegn"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Copyright",
+              "Value": "MariusAA"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 12,
+          "RegistrationName": "Bilde",
+          "AdaptiveElements": [],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Av",
+              "Value": "Faretegn"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Copyright",
+              "Value": "MariusAA"
+            }
+          ]
+        }
+      ],
+      "SnowProfile": null,
+      "AvalancheEvaluation": null,
+      "AvalancheActivityObs": null,
+      "AvalancheDangerObs": [],
+      "AvalancheEvalProblem": [],
+      "AvalancheEvaluation2": null,
+      "SnowCoverObs": null,
+      "WaterLevel": null,
+      "GeoHazardTID": 10,
+      "SourceTID": 0,
+      "DtObsTime": "2026-12-16T12:30:21+01:00",
+      "ObserverGroupID": null,
+      "ObserverGroupName": null,
+      "Anonymous": false
+    },
+    {
+      "RegId": 474286,
+      "ExternalReferenceId": "a62b32c6-65b9-4e96-8e7a-29bb46ef52e3",
+      "GeoHazardName": "Snø",
+      "DtRegTime": "2026-12-16T16:05:18+01:00",
+      "DtChangeTime": "2026-12-16T16:05:18+01:00",
+      "SourceName": "Ikke gitt",
+      "Observer": {
+        "NickName": "Arnnet",
+        "ObserverID": 3072,
+        "CompetenceLevelTID": 120,
+        "CompetenceLevelName": "***"
+      },
+      "ObsLocation": {
+        "ForecastRegionTID": 3011,
+        "ForecastRegionName": "Tromsø",
+        "Height": 852,
+        "MunicipalName": "Tromsø",
+        "MunicipalNo": "5501",
+        "CountryId": 578,
+        "CountryName": "Norge",
+        "UTMSourceName": "Klikk i kart i regObs-app",
+        "Title": "Tromsø / Tromsø",
+        "ObsLocationID": 304051,
+        "LocationName": null,
+        "LocationDescription": "Tromsø",
+        "Latitude": 69.676485,
+        "Longitude": 18.484353,
+        "UTMSourceTID": 35,
+        "Uncertainty": null
+      },
+      "Attachments": [
+        {
+          "AttachmentId": 546490,
+          "GeoHazardName": "Snø",
+          "RegistrationName": "Vær",
+          "UrlFormats": {
+            "Original": "https://api.regobs.no/Attachments/Original/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+            "Large": "https://api.regobs.no/Attachments/Large/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+            "Medium": "https://api.regobs.no/Attachments/Medium/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+            "Raw": "https://api.regobs.no/Attachments/Raw/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+            "Thumbnail": "https://api.regobs.no/Attachments/Thumbnail/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg"
+          },
+          "Url": "https://api.regobs.no/Attachments/Original/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+          "Photographer": null,
+          "Copyright": "Arnnet",
+          "Aspect": null,
+          "GeoHazardTID": 10,
+          "RegistrationTID": 21,
+          "Comment": null,
+          "AttachmentMimeType": "image/jpeg",
+          "IsMainAttachment": false
+        }
+      ],
+      "AvalancheActivityObs2": [
+        {
+          "EstimatedNumName": "Ingen skredaktivitet",
+          "ExposedHeightComboName": "Ikke gitt",
+          "AvalancheExtName": "Ikke gitt",
+          "AvalCauseName": "Ikke gitt",
+          "AvalTriggerSimpleName": "Ikke gitt",
+          "DestructiveSizeName": "Ikke gitt",
+          "AvalPropagationName": "Ikke gitt",
+          "EstimatedNumTID": 1,
+          "DtStart": "2026-12-16T00:00:00+01:00",
+          "DtEnd": "2026-12-16T23:59:00+01:00",
+          "ValidExposition": null,
+          "ExposedHeight1": null,
+          "ExposedHeight2": null,
+          "ExposedHeightComboTID": 0,
+          "AvalancheExtTID": 0,
+          "AvalCauseTID": 0,
+          "AvalTriggerSimpleTID": 0,
+          "DestructiveSizeTID": 0,
+          "AvalPropagationTID": 0,
+          "Comment": null
+        }
+      ],
+      "AvalancheEvalProblem2": [],
+      "AvalancheEvaluation3": null,
+      "AvalancheObs": null,
+      "CompressionTest": [],
+      "DangerObs": [
+        {
+          "GeoHazardName": "Snø",
+          "DangerSignName": "Ingen faretegn observert",
+          "GeoHazardTID": 10,
+          "DangerSignTID": 1,
+          "Comment": null
+        }
+      ],
+      "GeneralObservation": null,
+      "IceCoverObs": null,
+      "IceThickness": null,
+      "Incident": null,
+      "LandSlideObs": null,
+      "SnowProfile2": null,
+      "SnowSurfaceObservation": {
+        "SnowWindDepth24": null,
+        "SurfaceWaterContentName": "Ikke observert",
+        "SnowDriftName": "Ikke snøfokk",
+        "SnowSurfaceName": "Litt tørr løssnø (1-10cm)",
+        "SkiConditionsTID": null,
+        "SkiConditionsName": null,
+        "SurfaceRougnessTID": 0,
+        "SurfaceRougnessName": "Ikke observert",
+        "FootPenetration": null,
+        "SnowDepth": null,
+        "NewSnowDepth24": 0.02,
+        "NewSnowLine": null,
+        "SurfaceWaterContentTID": 0,
+        "SnowDriftTID": 1,
+        "SnowSurfaceTID": 103,
+        "Comment": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar.",
+        "HeightLimitLayeredSnow": null,
+        "SnowLine": null
+      },
+      "WeatherObservation": {
+        "PrecipitationName": "Ikke nedbør",
+        "WindDirectionName": "SØ",
+        "PrecipitationTID": 1,
+        "AirTemperature": null,
+        "WindSpeed": 4.0,
+        "WindDirection": 135,
+        "CloudCover": 90,
+        "Comment": "Delvis opphaldsvêr om morgon/tidleg føremiddag. Tilskyande midt på dagen."
+      },
+      "WaterLevel2": null,
+      "DamageObs": [],
+      "Summaries": [
+        {
+          "RegistrationTID": 13,
+          "RegistrationName": "Faretegn",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Type",
+                  "value": "Ingen faretegn observert"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Type",
+              "Value": "Ingen faretegn observert"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 33,
+          "RegistrationName": "Skredaktivitet",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Tid",
+                  "value": "16. des. I løpet av dagen (+01:00)"
+                },
+                {
+                  "title": "Antall, størrelse og skredutløser",
+                  "value": "Ingen skredaktivitet"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Tid",
+              "Value": "16. des. I løpet av dagen (+01:00)"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Antall, størrelse og skredutløser",
+              "Value": "Ingen skredaktivitet"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Vind",
+                  "value": "4 m/s fra SØ ↖"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "90% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Delvis opphaldsvêr om morgon/tidleg føremiddag. Tilskyande midt på dagen."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "4 m/s fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "90% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Delvis opphaldsvêr om morgon/tidleg føremiddag. Tilskyande midt på dagen."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Snøfokk",
+                  "value": "Ikke snøfokk"
+                },
+                {
+                  "title": "Siste døgn",
+                  "value": "2 cm"
+                },
+                {
+                  "title": "Snødekkehardhet",
+                  "value": "Litt tørr løssnø (1-10cm)"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøfokk",
+              "Value": "Ikke snøfokk"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Siste døgn",
+              "Value": "2 cm"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snødekkehardhet",
+              "Value": "Litt tørr løssnø (1-10cm)"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
+            }
+          ]
+        }
+      ],
+      "AttachmentSummaries": [
+        {
+          "RegistrationTID": 12,
+          "RegistrationName": "Bilde",
+          "AdaptiveElements": [],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Av",
+              "Value": "Vær"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Copyright",
+              "Value": "Arnnet"
+            }
+          ]
+        }
+      ],
+      "SnowProfile": null,
+      "AvalancheEvaluation": null,
+      "AvalancheActivityObs": null,
+      "AvalancheDangerObs": [],
+      "AvalancheEvalProblem": [],
+      "AvalancheEvaluation2": null,
+      "SnowCoverObs": null,
+      "WaterLevel": null,
+      "GeoHazardTID": 10,
+      "SourceTID": 0,
+      "DtObsTime": "2026-12-16T11:58:51+01:00",
+      "ObserverGroupID": null,
+      "ObserverGroupName": null,
+      "Anonymous": false
+    },
     {
       "RegId": 474174,
       "ExternalReferenceId": "214dfa04-0f8d-4adc-8318-7af80fc6a097",
@@ -5966,7 +6502,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "14. des. I løpet av dagen (+01:00)"
+                  "value": "14. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -5989,7 +6525,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "14. des. I løpet av dagen (+01:00)"
+              "Value": "14. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -6534,7 +7070,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "14. des. I løpet av dagen (+01:00)"
+                  "value": "14. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -6548,7 +7084,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "14. des. I løpet av dagen (+01:00)"
+              "Value": "14. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -7912,7 +8448,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "13. des. I løpet av dagen (+01:00)"
+                  "value": "13. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -7935,7 +8471,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "13. des. I løpet av dagen (+01:00)"
+              "Value": "13. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -8181,8 +8717,12 @@
               "type": "FactSet",
               "facts": [
                 {
-                  "title": "Tester",
-                  "value": "1 test knyttet til snøprofilen"
+                  "title": "Eksposisjon",
+                  "value": "NØ"
+                },
+                {
+                  "title": "Bratthet",
+                  "value": "17°"
                 }
               ]
             },
@@ -8217,12 +8757,6 @@
               "KindType": "Text",
               "Header": "Bratthet",
               "Value": "17°"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Tester",
-              "Value": "1 test knyttet til snøprofilen"
             },
             {
               "Kind": 1,
@@ -11009,7 +11543,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "13. des. I løpet av dagen (+01:00)"
+                  "value": "13. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -11032,7 +11566,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "13. des. I løpet av dagen (+01:00)"
+              "Value": "13. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -13005,7 +13539,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "12. des. I løpet av dagen (+01:00)"
+                  "value": "12. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -13019,7 +13553,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "12. des. I løpet av dagen (+01:00)"
+              "Value": "12. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -15415,59 +15949,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-15 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "8 m/s fra SØ ↖"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Kaldt og klart. Vinden tar stedvis."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-15 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "8 m/s fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Kaldt og klart. Vinden tar stedvis."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -15557,6 +16038,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Det er skiføre fra bilen. Ved 115 moh. er det ingen tegn til fokksnø i øvre del av snødekket. Der snødekket er tynt, har det begynt å fryse til under snøen. Elva er fortsatt åpen. Snøoverflaten bærer tydelig preg av kulde og utstråling.\nOver tregrensen er det tegn til begrenset vindtransport. Det er godt utviklet overflaterim på skjermede steder, mens vindutsatte partier er avblåst. Snøfordelingen er typisk for vindpåvirket terreng, men det har ikke vært betydelig snøtransport.\n\nFra 300 moh er det tørr sammenhengende skare som såle. Fant ingen fukt i snøpakken over. I skogen er det stående rom over store områder. Ingen stående rim over tregrensen."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-15 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "8 m/s fra SØ ↖"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Kaldt og klart. Vinden tar stedvis."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-15 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "8 m/s fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Kaldt og klart. Vinden tar stedvis."
             }
           ]
         },
@@ -16803,59 +17337,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-18 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "fra SØ ↖"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Flott vær. Klart og kaldt med vindkast"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-18 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Flott vær. Klart og kaldt med vindkast"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -16935,6 +17416,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Lite snø nede i skog. Mer bærende over skoggrensen og høyere opp. Snøen har lagt seg lesider og det er stor forskjell på snømengden."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-18 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "fra SØ ↖"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Flott vær. Klart og kaldt med vindkast"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-18 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Flott vær. Klart og kaldt med vindkast"
             }
           ]
         },
@@ -18256,7 +18790,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "11. des. I løpet av dagen (+01:00)"
+                  "value": "11. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -18279,7 +18813,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "11. des. I løpet av dagen (+01:00)"
+              "Value": "11. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -19403,7 +19937,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "11. des. I løpet av dagen (+01:00)"
+                  "value": "11. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -19417,7 +19951,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "11. des. I løpet av dagen (+01:00)"
+              "Value": "11. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -19690,8 +20224,12 @@
               "type": "FactSet",
               "facts": [
                 {
-                  "title": "Tester",
-                  "value": "1 test knyttet til snøprofilen"
+                  "title": "Eksposisjon",
+                  "value": "N"
+                },
+                {
+                  "title": "Bratthet",
+                  "value": "28°"
                 }
               ]
             },
@@ -19726,12 +20264,6 @@
               "KindType": "Text",
               "Header": "Bratthet",
               "Value": "28°"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Tester",
-              "Value": "1 test knyttet til snøprofilen"
             },
             {
               "Kind": 1,
@@ -21476,69 +22008,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-5,6 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "2 m/s fra SØ ↖"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "10% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Stille og rolig vær i dag på steinskardtinden. Mulig litt trekk på 350-400moh. Kalt og klart. Noe mere skyer mot Lyngen."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-5,6 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "2 m/s fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "10% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Stille og rolig vær i dag på steinskardtinden. Mulig litt trekk på 350-400moh. Kalt og klart. Noe mere skyer mot Lyngen."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -21628,6 +22097,69 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Det er fortsatt generelt vældi lite snø i fjellet.  Tenker at opp til ca 300-350moh er det generelle snødybde 20-25cm. Over dette variabelt mtp leformasjoner og leheng, her målte jeg på noen få isolerte plasser 100-150cm ( i leheng). Fra overgang skog -fjell og opp er det generelle snødekket Hard  fokksnø som stedvis er bærende og stedvis utfordrende....  På rygger og rabber er den gamle isskaren blåst frem og det er ikke særlig med snø, og mye stein stikker opp.\nGikk litt til opp fra obs punkt og samme harde fokksnø opp til 600-650moh. Snakket og med noen som kom ned \"normalveien\" og de hadde også hatt vindpakket hard fokksnø generelt. Fikk også info fra noen som hadde vært/prøvd seg opp mot 884, det var hardt og vindpakket der også."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-5,6 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "2 m/s fra SØ ↖"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "10% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Stille og rolig vær i dag på steinskardtinden. Mulig litt trekk på 350-400moh. Kalt og klart. Noe mere skyer mot Lyngen."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-5,6 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "2 m/s fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "10% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Stille og rolig vær i dag på steinskardtinden. Mulig litt trekk på 350-400moh. Kalt og klart. Noe mere skyer mot Lyngen."
             }
           ]
         },
@@ -22875,7 +23407,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "11. des. I løpet av dagen (+01:00)"
+                  "value": "11. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -22889,7 +23421,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "11. des. I løpet av dagen (+01:00)"
+              "Value": "11. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -23771,39 +24303,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Lite skyer og vind i dag, ingen nedbør"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Lite skyer og vind i dag, ingen nedbør"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -23873,6 +24372,39 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Delvis vindpåvirket overflate, ellers en del myk snø i toppen"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Lite skyer og vind i dag, ingen nedbør"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Lite skyer og vind i dag, ingen nedbør"
             }
           ]
         },
@@ -24340,39 +24872,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Vindstille hele turen"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Vindstille hele turen"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -24432,6 +24931,39 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Generelt 5-10cm ubunden snø på normalruta opp Akselkollen, med fokksnø og/eller et fuktig delvis frosset lag under"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Vindstille hele turen"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Vindstille hele turen"
             }
           ]
         },
@@ -25048,7 +25580,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "11. des. I løpet av dagen (+01:00)"
+                  "value": "11. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -25062,7 +25594,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "11. des. I løpet av dagen (+01:00)"
+              "Value": "11. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -26721,49 +27253,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Vind",
-                  "value": "fra SØ ↖"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Moderat vind på flata og eksponerte områder med snøtransport langs bakken. Vindstille i skjerma formasjoner"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Moderat vind på flata og eksponerte områder med snøtransport langs bakken. Vindstille i skjerma formasjoner"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -26813,6 +27302,49 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Lite snø og oppstikkende stein opp til toppen. I skjerma formasjoner som store boller var snødekket mer sammenhengende. Men selv her er snødybden liten. På steinskartind har vinden erodert snøen delvis ned til skare eller til vindpakket hard snø. I skogen er snøen løs og fin, men lite."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Vind",
+                  "value": "fra SØ ↖"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Moderat vind på flata og eksponerte områder med snøtransport langs bakken. Vindstille i skjerma formasjoner"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Moderat vind på flata og eksponerte områder med snøtransport langs bakken. Vindstille i skjerma formasjoner"
             }
           ]
         },
@@ -29974,39 +30506,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Vind",
-                  "value": "2 m/s"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Betydelig mindre vind enn meldt, men ingen tvil om at det har blåst. Ca. 6 m/s på toppen"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "2 m/s"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Betydelig mindre vind enn meldt, men ingen tvil om at det har blåst. Ca. 6 m/s på toppen"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -30076,6 +30575,39 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Bra såle og skiføre helt fra bilveien. Fram til tregrensa ligger det opp til 30 cent løssnø, som går over til å bli mer vindpåvirka (men myk) over tregrensa."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Vind",
+                  "value": "2 m/s"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Betydelig mindre vind enn meldt, men ingen tvil om at det har blåst. Ca. 6 m/s på toppen"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "2 m/s"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Betydelig mindre vind enn meldt, men ingen tvil om at det har blåst. Ca. 6 m/s på toppen"
             }
           ]
         },
@@ -31184,59 +31716,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "4 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "6 m/s"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Syr vind fra sør som transporterer løssnøen som kommet."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "4 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "6 m/s"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Syr vind fra sør som transporterer løssnøen som kommet."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -31296,6 +31775,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "I skogen er det 5 til 20 cm, litt fastere snø. Når man nærmer seg skoggrensa ligger det inntil 40 cm i formasjoner i le for vinden. Der vinden tatt er det bart. Fra skoggrensa til ca 600moh er snøen ujevnt fordelt. I leformasjoner som feks bekkedaler ligger det snø og på konvekser er det stort sett avblåst. Snødybden varierer mellom ca 0 og 1 m. Overflaten er stort sett vind påvirket i forskjellig grad. Litt løsere snø noen plass og fast skare andre. Relativt uforutsigbart føre for skikjøring pga de forskjellige snøtypene. \nOver 600 blir snødekket mer sammenhengende. Så litt synd at det var der turen tok slutt i dag 🙂"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "4 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "6 m/s"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Syr vind fra sør som transporterer løssnøen som kommet."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "4 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "6 m/s"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Syr vind fra sør som transporterer løssnøen som kommet."
             }
           ]
         },
@@ -35829,69 +36361,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Snø"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-3,1 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "7 m/s fra SØ ↖"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "85% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Vinden og snøfall tar seg opp under obs. Blåser mer i høyden enn nede i skogen."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Snø"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-3,1 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "7 m/s fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "85% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Vinden og snøfall tar seg opp under obs. Blåser mer i høyden enn nede i skogen."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -35961,6 +36430,69 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Det er i regionen store forskjeller. Sør i regionen  har mildværet stort sett smeltet snø fra skoggrensen og ned. Nordre del er det mer snø. \nI skogen ligger det på Kvænangsfjellet fra 10-50 cm ny snø over den våte og kornete eldre snøen.  Over skoggrensen er snøen helt tørr og av varierende tykkelse. Det eldre snødekket er vått og tidligere KK er stort sett nøytralisert. Over konvekser er snøen mer bundet av vinden, men ikke mer enn 4F. Eldre skaresnø og stein stikker opp her og det.  Noe snøfokk i høyden."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Snø"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-3,1 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "7 m/s fra SØ ↖"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "85% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Vinden og snøfall tar seg opp under obs. Blåser mer i høyden enn nede i skogen."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Snø"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-3,1 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "7 m/s fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "85% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Vinden og snøfall tar seg opp under obs. Blåser mer i høyden enn nede i skogen."
             }
           ]
         },
@@ -38769,6 +39301,69 @@
           ]
         },
         {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Sludd"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "0 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "5 m/s fra V →"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "100% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Bygevær.\n\nDet regner i lavlandet, og det går over til sludd fra ca. 200 meter over havet. Fra 350 meter legger det seg hvit snø på bakken.\n\nDet er lite vind. Nede i lavlandet bærer både snødekket og terrenget preg av at det har regnet betydelig."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Sludd"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "0 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "5 m/s fra V →"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "100% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Bygevær.\n\nDet regner i lavlandet, og det går over til sludd fra ca. 200 meter over havet. Fra 350 meter legger det seg hvit snø på bakken.\n\nDet er lite vind. Nede i lavlandet bærer både snødekket og terrenget preg av at det har regnet betydelig."
+            }
+          ]
+        },
+        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -38858,69 +39453,6 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Ved havnivå er det bart og kun få flekker, stedvis is, opp til 150-200 meter over havet. Der begynner snødekket å bli sammenhengende, men gjennomfuktig og helt grått av sørpe i bunnen. Det er åpne elver og nokså stor vannføring i de elveløpene som er rundt omkring.\n\nFra 300 meter har det begynt å samle seg med nysnø på toppen, og det blir gradvis mer. Jeg var oppe til 400 meter i dag. Der var det mellom 10 og 15 centimeter med nysnø på toppen, men hele snøpakken er gjennomfuktet og isoterm: 0,4 grader gjennom hele snøpakken. Det er ingen skarpe krystaller, alt virker avrundet og fuktig opp til den høyden.\n\nDet var ikke over 450 meter i dag, men over tregrensa så bærer snødekket preg av at det har vært mer vind ifra sydvest og vestlig retning, hvor det er større striper og puter i leheng mot øst og nord.\n\nDet lille man fikk se oppover mot høyden er at det har snødd betydelig, men det har ikke vært veldig kraftig vind. Så det ser ikke ut til at det har vært veldig stor snøtransport foreløpig, men det er betydel"
-            }
-          ]
-        },
-        {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Sludd"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "0 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "5 m/s fra V →"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "100% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Bygevær.\n\nDet regner i lavlandet, og det går over til sludd fra ca. 200 meter over havet. Fra 350 meter legger det seg hvit snø på bakken.\n\nDet er lite vind. Nede i lavlandet bærer både snødekket og terrenget preg av at det har regnet betydelig."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Sludd"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "0 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "5 m/s fra V →"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "100% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Bygevær.\n\nDet regner i lavlandet, og det går over til sludd fra ca. 200 meter over havet. Fra 350 meter legger det seg hvit snø på bakken.\n\nDet er lite vind. Nede i lavlandet bærer både snødekket og terrenget preg av at det har regnet betydelig."
             }
           ]
         },
@@ -39940,6 +40472,69 @@
           ]
         },
         {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Snø"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-2 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "12 m/s fra V →"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "100% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Lavere temperaturer, fra 7-8 grader ved fjorden i går til 2-3 grader i dag. Bygevær fra vest med sludd og mye vind. Snø over ca. 300 moh."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Snø"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-2 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "12 m/s fra V →"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "100% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Lavere temperaturer, fra 7-8 grader ved fjorden i går til 2-3 grader i dag. Bygevær fra vest med sludd og mye vind. Snø over ca. 300 moh."
+            }
+          ]
+        },
+        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -40029,69 +40624,6 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Det er generelt lite snø i regionen. Mildvær og regn høyt til fjells, særlig lørdag, har påvirket snødekket over hele fjøla. Antakelig har snødekket vært gjennomfuktet minst opp til rundt 7-800 moh. Det har gått spesielt hardt ut over snøen i lavlandet. Høyt til fjells har det kommet noe påfyll av nysnø sammen med vind, i hovedsak fra vest. Søndag formiddag har det kommet rundt 10 cm fuktig nysnø over ca. 300 moh. Denne fester seg godt til underliggende gjennomfuktet snødekke. Fra ca. 550 moh er nysnøen tørr nok til at den kan transporteres av vind fra vest. Derfor kan det finnes ferske fokksnøflak i leheng over denne høyden. Ellers er det avblåst på rabber, stedvis litt skare, oppstikkende stein og åpne bekker også i fjellet. Påfyll av snø gjør likevel skiføret ganske bra og betydelig bedre enn forrige helg."
-            }
-          ]
-        },
-        {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Snø"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-2 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "12 m/s fra V →"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "100% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Lavere temperaturer, fra 7-8 grader ved fjorden i går til 2-3 grader i dag. Bygevær fra vest med sludd og mye vind. Snø over ca. 300 moh."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Snø"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-2 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "12 m/s fra V →"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "100% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Lavere temperaturer, fra 7-8 grader ved fjorden i går til 2-3 grader i dag. Bygevær fra vest med sludd og mye vind. Snø over ca. 300 moh."
             }
           ]
         },
@@ -42748,6 +43280,69 @@
           ]
         },
         {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Regn"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "3 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "12 m/s fra S ↑"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "100% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Mye vær i dag. Generelt \"pissregn\" og mye vind i høyden. (Fra 400moh og opp).  Åpne elver fra Nordfjellet og skarsfjellet. Overvann på fløyvannet."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Regn"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "3 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "12 m/s fra S ↑"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "100% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Mye vær i dag. Generelt \"pissregn\" og mye vind i høyden. (Fra 400moh og opp).  Åpne elver fra Nordfjellet og skarsfjellet. Overvann på fløyvannet."
+            }
+          ]
+        },
+        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -42827,69 +43422,6 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Generelt veldig lite snø igjen nå, tenker vi nå har noe som ligner \"sammenhengende\" snødekke fra 400-500moh og opp. Under dette veldig varierende. I SV sider nesten bart. Ref bilde Nordfjellet / Tomasjord. Det er lite snø fra fjellheisen og opp til fløyvannet. Ref bilde.\nLite snø på Tromsdalstinden også."
-            }
-          ]
-        },
-        {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Regn"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "3 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "12 m/s fra S ↑"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "100% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Mye vær i dag. Generelt \"pissregn\" og mye vind i høyden. (Fra 400moh og opp).  Åpne elver fra Nordfjellet og skarsfjellet. Overvann på fløyvannet."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Regn"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "3 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "12 m/s fra S ↑"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "100% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Mye vær i dag. Generelt \"pissregn\" og mye vind i høyden. (Fra 400moh og opp).  Åpne elver fra Nordfjellet og skarsfjellet. Overvann på fløyvannet."
             }
           ]
         },
@@ -48175,49 +48707,6 @@
           ]
         },
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Snøfokk",
-                  "value": "Lett snøfokk"
-                },
-                {
-                  "title": "Snødekkehardhet",
-                  "value": "Litt tørr løssnø (1-10cm)"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Mulig å gå på ski fra veien. 15cm våt toppet med nydelig bruddskare. Ikke store endringer i snødekket før over tregrensa. 30 -40 cm snødybde rundt skoggrensa. Derfra gradvis økende. 5 cm nysnø på skaren. Generelt lite snø i terrenget."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snøfokk",
-              "Value": "Lett snøfokk"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snødekkehardhet",
-              "Value": "Litt tørr løssnø (1-10cm)"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Mulig å gå på ski fra veien. 15cm våt toppet med nydelig bruddskare. Ikke store endringer i snødekket før over tregrensa. 30 -40 cm snødybde rundt skoggrensa. Derfra gradvis økende. 5 cm nysnø på skaren. Generelt lite snø i terrenget."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -48267,6 +48756,49 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Turen gikk i le, men så noe snøfokk på ryggene"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Snøfokk",
+                  "value": "Lett snøfokk"
+                },
+                {
+                  "title": "Snødekkehardhet",
+                  "value": "Litt tørr løssnø (1-10cm)"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Mulig å gå på ski fra veien. 15cm våt toppet med nydelig bruddskare. Ikke store endringer i snødekket før over tregrensa. 30 -40 cm snødybde rundt skoggrensa. Derfra gradvis økende. 5 cm nysnø på skaren. Generelt lite snø i terrenget."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøfokk",
+              "Value": "Lett snøfokk"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snødekkehardhet",
+              "Value": "Litt tørr løssnø (1-10cm)"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Mulig å gå på ski fra veien. 15cm våt toppet med nydelig bruddskare. Ikke store endringer i snødekket før over tregrensa. 30 -40 cm snødybde rundt skoggrensa. Derfra gradvis økende. 5 cm nysnø på skaren. Generelt lite snø i terrenget."
             }
           ]
         },
@@ -55250,11 +55782,11 @@
       "Anonymous": false
     },
     {
-      "RegId": 471853,
-      "ExternalReferenceId": "63495ad9-a303-4090-814e-ab9247d4daf5",
+      "RegId": 471854,
+      "ExternalReferenceId": "cd54c832-870e-4b8f-a9ec-d6b6c6a5edcf",
       "GeoHazardName": "Snø",
-      "DtRegTime": "2026-12-01T07:17:06+01:00",
-      "DtChangeTime": "2026-12-01T07:17:06+01:00",
+      "DtRegTime": "2026-12-01T07:17:08+01:00",
+      "DtChangeTime": "2026-12-01T07:17:08+01:00",
       "SourceName": "Ikke gitt",
       "Observer": {
         "NickName": "vegdrift@tromsogfinnmark",
@@ -55272,7 +55804,7 @@
         "CountryName": "Norge",
         "UTMSourceName": "NVDB",
         "Title": "Tromsø / D5430(TFFK1) 5430 Tromsø",
-        "ObsLocationID": 302803,
+        "ObsLocationID": 302804,
         "LocationName": "D5430(TFFK1) 5430 Tromsø",
         "LocationDescription": "Gjelder kontraktsområdet som helhet",
         "Latitude": 69.8305984486,
@@ -55441,11 +55973,11 @@
       "Anonymous": false
     },
     {
-      "RegId": 471854,
-      "ExternalReferenceId": "cd54c832-870e-4b8f-a9ec-d6b6c6a5edcf",
+      "RegId": 471853,
+      "ExternalReferenceId": "63495ad9-a303-4090-814e-ab9247d4daf5",
       "GeoHazardName": "Snø",
-      "DtRegTime": "2026-12-01T07:17:08+01:00",
-      "DtChangeTime": "2026-12-01T07:17:08+01:00",
+      "DtRegTime": "2026-12-01T07:17:06+01:00",
+      "DtChangeTime": "2026-12-01T07:17:06+01:00",
       "SourceName": "Ikke gitt",
       "Observer": {
         "NickName": "vegdrift@tromsogfinnmark",
@@ -55463,7 +55995,7 @@
         "CountryName": "Norge",
         "UTMSourceName": "NVDB",
         "Title": "Tromsø / D5430(TFFK1) 5430 Tromsø",
-        "ObsLocationID": 302804,
+        "ObsLocationID": 302803,
         "LocationName": "D5430(TFFK1) 5430 Tromsø",
         "LocationDescription": "Gjelder kontraktsområdet som helhet",
         "Latitude": 69.8305984486,
@@ -88441,7 +88973,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "14. nov. I løpet av dagen (+01:00)"
+                  "value": "14. nov. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -88455,7 +88987,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "14. nov. I løpet av dagen (+01:00)"
+              "Value": "14. nov. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -105884,8 +106416,12 @@
               "type": "FactSet",
               "facts": [
                 {
-                  "title": "Tester",
-                  "value": "1 test knyttet til snøprofilen"
+                  "title": "Eksposisjon",
+                  "value": "NØ"
+                },
+                {
+                  "title": "Bratthet",
+                  "value": "17°"
                 }
               ]
             },
@@ -105920,12 +106456,6 @@
               "KindType": "Text",
               "Header": "Bratthet",
               "Value": "17°"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Tester",
-              "Value": "1 test knyttet til snøprofilen"
             },
             {
               "Kind": 1,
@@ -115953,7 +116483,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "11. des. I løpet av dagen"
+                  "value": "11. des. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -115976,7 +116506,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "11. des. I løpet av dagen"
+              "Value": "11. des. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -115989,69 +116519,6 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Kunne ikke se noe. Men ser på varsom at det var meldt inn et str 1 skred på steinskardtinden. Jeg tenker det var skiløperutløst. Og som forventet ifh til hvor det løsnet."
-            }
-          ]
-        },
-        {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-5,6 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "2 m/s fra SØ ↖"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "10% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Stille og rolig vær i dag på steinskardtinden. Mulig litt trekk på 350-400moh. Kalt og klart. Noe mere skyer mot Lyngen."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-5,6 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "2 m/s fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "10% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Stille og rolig vær i dag på steinskardtinden. Mulig litt trekk på 350-400moh. Kalt og klart. Noe mere skyer mot Lyngen."
             }
           ]
         },
@@ -116145,6 +116612,69 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Det er fortsatt generelt vældi lite snø i fjellet.  Tenker at opp til ca 300-350moh er det generelle snødybde 20-25cm. Over dette variabelt mtp leformasjoner og leheng, her målte jeg på noen få isolerte plasser 100-150cm ( i leheng). Fra overgang skog -fjell og opp er det generelle snødekket Hard  fokksnø som stedvis er bærende og stedvis utfordrende....  På rygger og rabber er den gamle isskaren blåst frem og det er ikke særlig med snø, og mye stein stikker opp.\nGikk litt til opp fra obs punkt og samme harde fokksnø opp til 600-650moh. Snakket og med noen som kom ned \"normalveien\" og de hadde også hatt vindpakket hard fokksnø generelt. Fikk også info fra noen som hadde vært/prøvd seg opp mot 884, det var hardt og vindpakket der også."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-5,6 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "2 m/s fra SØ ↖"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "10% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Stille og rolig vær i dag på steinskardtinden. Mulig litt trekk på 350-400moh. Kalt og klart. Noe mere skyer mot Lyngen."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-5,6 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "2 m/s fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "10% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Stille og rolig vær i dag på steinskardtinden. Mulig litt trekk på 350-400moh. Kalt og klart. Noe mere skyer mot Lyngen."
             }
           ]
         },
@@ -120251,6 +120781,69 @@
           ]
         },
         {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Snø"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-2 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "12 m/s fra V →"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "100% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Lavere temperaturer, fra 7-8 grader ved fjorden i går til 2-3 grader i dag. Bygevær fra vest med sludd og mye vind. Snø over ca. 300 moh."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Snø"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-2 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "12 m/s fra V →"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "100% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Lavere temperaturer, fra 7-8 grader ved fjorden i går til 2-3 grader i dag. Bygevær fra vest med sludd og mye vind. Snø over ca. 300 moh."
+            }
+          ]
+        },
+        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -120340,69 +120933,6 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Det er generelt lite snø i regionen. Mildvær og regn høyt til fjells, særlig lørdag, har påvirket snødekket over hele fjøla. Antakelig har snødekket vært gjennomfuktet minst opp til rundt 7-800 moh. Det har gått spesielt hardt ut over snøen i lavlandet. Høyt til fjells har det kommet noe påfyll av nysnø sammen med vind, i hovedsak fra vest. Søndag formiddag har det kommet rundt 10 cm fuktig nysnø over ca. 300 moh. Denne fester seg godt til underliggende gjennomfuktet snødekke. Fra ca. 550 moh er nysnøen tørr nok til at den kan transporteres av vind fra vest. Derfor kan det finnes ferske fokksnøflak i leheng over denne høyden. Ellers er det avblåst på rabber, stedvis litt skare, oppstikkende stein og åpne bekker også i fjellet. Påfyll av snø gjør likevel skiføret ganske bra og betydelig bedre enn forrige helg."
-            }
-          ]
-        },
-        {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Snø"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-2 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "12 m/s fra V →"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "100% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Lavere temperaturer, fra 7-8 grader ved fjorden i går til 2-3 grader i dag. Bygevær fra vest med sludd og mye vind. Snø over ca. 300 moh."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Snø"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-2 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "12 m/s fra V →"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "100% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Lavere temperaturer, fra 7-8 grader ved fjorden i går til 2-3 grader i dag. Bygevær fra vest med sludd og mye vind. Snø over ca. 300 moh."
             }
           ]
         },
@@ -125634,49 +126164,6 @@
           ]
         },
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Snøfokk",
-                  "value": "Lett snøfokk"
-                },
-                {
-                  "title": "Snødekkehardhet",
-                  "value": "Litt tørr løssnø (1-10cm)"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Mulig å gå på ski fra veien. 15cm våt toppet med nydelig bruddskare. Ikke store endringer i snødekket før over tregrensa. 30 -40 cm snødybde rundt skoggrensa. Derfra gradvis økende. 5 cm nysnø på skaren. Generelt lite snø i terrenget."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snøfokk",
-              "Value": "Lett snøfokk"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snødekkehardhet",
-              "Value": "Litt tørr løssnø (1-10cm)"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Mulig å gå på ski fra veien. 15cm våt toppet med nydelig bruddskare. Ikke store endringer i snødekket før over tregrensa. 30 -40 cm snødybde rundt skoggrensa. Derfra gradvis økende. 5 cm nysnø på skaren. Generelt lite snø i terrenget."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -125726,6 +126213,49 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Turen gikk i le, men så noe snøfokk på ryggene"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Snøfokk",
+                  "value": "Lett snøfokk"
+                },
+                {
+                  "title": "Snødekkehardhet",
+                  "value": "Litt tørr løssnø (1-10cm)"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Mulig å gå på ski fra veien. 15cm våt toppet med nydelig bruddskare. Ikke store endringer i snødekket før over tregrensa. 30 -40 cm snødybde rundt skoggrensa. Derfra gradvis økende. 5 cm nysnø på skaren. Generelt lite snø i terrenget."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøfokk",
+              "Value": "Lett snøfokk"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snødekkehardhet",
+              "Value": "Litt tørr løssnø (1-10cm)"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Mulig å gå på ski fra veien. 15cm våt toppet med nydelig bruddskare. Ikke store endringer i snødekket før over tregrensa. 30 -40 cm snødybde rundt skoggrensa. Derfra gradvis økende. 5 cm nysnø på skaren. Generelt lite snø i terrenget."
             }
           ]
         },
@@ -128312,69 +128842,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Snø"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-3,1 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "7 m/s fra SØ ↖"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "85% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Vinden og snøfall tar seg opp under obs. Blåser mer i høyden enn nede i skogen."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Snø"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-3,1 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "7 m/s fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "85% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Vinden og snøfall tar seg opp under obs. Blåser mer i høyden enn nede i skogen."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -128444,6 +128911,69 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Det er i regionen store forskjeller. Sør i regionen  har mildværet stort sett smeltet snø fra skoggrensen og ned. Nordre del er det mer snø. \nI skogen ligger det på Kvænangsfjellet fra 10-50 cm ny snø over den våte og kornete eldre snøen.  Over skoggrensen er snøen helt tørr og av varierende tykkelse. Det eldre snødekket er vått og tidligere KK er stort sett nøytralisert. Over konvekser er snøen mer bundet av vinden, men ikke mer enn 4F. Eldre skaresnø og stein stikker opp her og det.  Noe snøfokk i høyden."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Snø"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-3,1 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "7 m/s fra SØ ↖"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "85% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Vinden og snøfall tar seg opp under obs. Blåser mer i høyden enn nede i skogen."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Snø"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-3,1 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "7 m/s fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "85% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Vinden og snøfall tar seg opp under obs. Blåser mer i høyden enn nede i skogen."
             }
           ]
         },
@@ -131295,59 +131825,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-15 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "8 m/s fra SØ ↖"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Kaldt og klart. Vinden tar stedvis."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-15 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "8 m/s fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Kaldt og klart. Vinden tar stedvis."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -131437,6 +131914,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Det er skiføre fra bilen. Ved 115 moh. er det ingen tegn til fokksnø i øvre del av snødekket. Der snødekket er tynt, har det begynt å fryse til under snøen. Elva er fortsatt åpen. Snøoverflaten bærer tydelig preg av kulde og utstråling.\nOver tregrensen er det tegn til begrenset vindtransport. Det er godt utviklet overflaterim på skjermede steder, mens vindutsatte partier er avblåst. Snøfordelingen er typisk for vindpåvirket terreng, men det har ikke vært betydelig snøtransport.\n\nFra 300 moh er det tørr sammenhengende skare som såle. Fant ingen fukt i snøpakken over. I skogen er det stående rom over store områder. Ingen stående rim over tregrensen."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-15 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "8 m/s fra SØ ↖"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Kaldt og klart. Vinden tar stedvis."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-15 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "8 m/s fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Kaldt og klart. Vinden tar stedvis."
             }
           ]
         },
@@ -137858,59 +138388,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "-18 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "fra SØ ↖"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Flott vær. Klart og kaldt med vindkast"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "-18 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Flott vær. Klart og kaldt med vindkast"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -137990,6 +138467,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Lite snø nede i skog. Mer bærende over skoggrensen og høyere opp. Snøen har lagt seg lesider og det er stor forskjell på snømengden."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "-18 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "fra SØ ↖"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Flott vær. Klart og kaldt med vindkast"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "-18 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Flott vær. Klart og kaldt med vindkast"
             }
           ]
         },
@@ -142631,7 +143161,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "11. des. I løpet av dagen"
+                  "value": "11. des. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -142645,46 +143175,13 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "11. des. I løpet av dagen"
+              "Value": "11. des. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
               "KindType": "Text",
               "Header": "Antall, størrelse og skredutløser",
               "Value": "Ingen skredaktivitet"
-            }
-          ]
-        },
-        {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Lite skyer og vind i dag, ingen nedbør"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Lite skyer og vind i dag, ingen nedbør"
             }
           ]
         },
@@ -142758,6 +143255,39 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Delvis vindpåvirket overflate, ellers en del myk snø i toppen"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Lite skyer og vind i dag, ingen nedbør"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Lite skyer og vind i dag, ingen nedbør"
             }
           ]
         },
@@ -149130,59 +149660,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "4 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "6 m/s"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Syr vind fra sør som transporterer løssnøen som kommet."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "4 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "6 m/s"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Syr vind fra sør som transporterer løssnøen som kommet."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -149242,6 +149719,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "I skogen er det 5 til 20 cm, litt fastere snø. Når man nærmer seg skoggrensa ligger det inntil 40 cm i formasjoner i le for vinden. Der vinden tatt er det bart. Fra skoggrensa til ca 600moh er snøen ujevnt fordelt. I leformasjoner som feks bekkedaler ligger det snø og på konvekser er det stort sett avblåst. Snødybden varierer mellom ca 0 og 1 m. Overflaten er stort sett vind påvirket i forskjellig grad. Litt løsere snø noen plass og fast skare andre. Relativt uforutsigbart føre for skikjøring pga de forskjellige snøtypene. \nOver 600 blir snødekket mer sammenhengende. Så litt synd at det var der turen tok slutt i dag 🙂"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "4 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "6 m/s"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Syr vind fra sør som transporterer løssnøen som kommet."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "4 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "6 m/s"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Syr vind fra sør som transporterer løssnøen som kommet."
             }
           ]
         },
@@ -155056,6 +155586,69 @@
           ]
         },
         {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Sludd"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "0 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "5 m/s fra V →"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "100% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Bygevær.\n\nDet regner i lavlandet, og det går over til sludd fra ca. 200 meter over havet. Fra 350 meter legger det seg hvit snø på bakken.\n\nDet er lite vind. Nede i lavlandet bærer både snødekket og terrenget preg av at det har regnet betydelig."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Sludd"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "0 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "5 m/s fra V →"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "100% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Bygevær.\n\nDet regner i lavlandet, og det går over til sludd fra ca. 200 meter over havet. Fra 350 meter legger det seg hvit snø på bakken.\n\nDet er lite vind. Nede i lavlandet bærer både snødekket og terrenget preg av at det har regnet betydelig."
+            }
+          ]
+        },
+        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -155145,69 +155738,6 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Ved havnivå er det bart og kun få flekker, stedvis is, opp til 150-200 meter over havet. Der begynner snødekket å bli sammenhengende, men gjennomfuktig og helt grått av sørpe i bunnen. Det er åpne elver og nokså stor vannføring i de elveløpene som er rundt omkring.\n\nFra 300 meter har det begynt å samle seg med nysnø på toppen, og det blir gradvis mer. Jeg var oppe til 400 meter i dag. Der var det mellom 10 og 15 centimeter med nysnø på toppen, men hele snøpakken er gjennomfuktet og isoterm: 0,4 grader gjennom hele snøpakken. Det er ingen skarpe krystaller, alt virker avrundet og fuktig opp til den høyden.\n\nDet var ikke over 450 meter i dag, men over tregrensa så bærer snødekket preg av at det har vært mer vind ifra sydvest og vestlig retning, hvor det er større striper og puter i leheng mot øst og nord.\n\nDet lille man fikk se oppover mot høyden er at det har snødd betydelig, men det har ikke vært veldig kraftig vind. Så det ser ikke ut til at det har vært veldig stor snøtransport foreløpig, men det er betydel"
-            }
-          ]
-        },
-        {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Sludd"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "0 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "5 m/s fra V →"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "100% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Bygevær.\n\nDet regner i lavlandet, og det går over til sludd fra ca. 200 meter over havet. Fra 350 meter legger det seg hvit snø på bakken.\n\nDet er lite vind. Nede i lavlandet bærer både snødekket og terrenget preg av at det har regnet betydelig."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Sludd"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "0 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "5 m/s fra V →"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "100% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Bygevær.\n\nDet regner i lavlandet, og det går over til sludd fra ca. 200 meter over havet. Fra 350 meter legger det seg hvit snø på bakken.\n\nDet er lite vind. Nede i lavlandet bærer både snødekket og terrenget preg av at det har regnet betydelig."
             }
           ]
         },
@@ -156119,7 +156649,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "11. des. I løpet av dagen"
+                  "value": "11. des. I løpet av dagen (+01:00)"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -156142,7 +156672,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "11. des. I løpet av dagen"
+              "Value": "11. des. I løpet av dagen (+01:00)"
             },
             {
               "Kind": 1,
@@ -167899,49 +168429,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Vind",
-                  "value": "fra SØ ↖"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Moderat vind på flata og eksponerte områder med snøtransport langs bakken. Vindstille i skjerma formasjoner"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "fra SØ ↖"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Moderat vind på flata og eksponerte områder med snøtransport langs bakken. Vindstille i skjerma formasjoner"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -167991,6 +168478,49 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Lite snø og oppstikkende stein opp til toppen. I skjerma formasjoner som store boller var snødekket mer sammenhengende. Men selv her er snødybden liten. På steinskartind har vinden erodert snøen delvis ned til skare eller til vindpakket hard snø. I skogen er snøen løs og fin, men lite."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Vind",
+                  "value": "fra SØ ↖"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Moderat vind på flata og eksponerte områder med snøtransport langs bakken. Vindstille i skjerma formasjoner"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Moderat vind på flata og eksponerte områder med snøtransport langs bakken. Vindstille i skjerma formasjoner"
             }
           ]
         },
@@ -183386,8 +183916,12 @@
               "type": "FactSet",
               "facts": [
                 {
-                  "title": "Tester",
-                  "value": "1 test knyttet til snøprofilen"
+                  "title": "Eksposisjon",
+                  "value": "N"
+                },
+                {
+                  "title": "Bratthet",
+                  "value": "28°"
                 }
               ]
             },
@@ -183422,12 +183956,6 @@
               "KindType": "Text",
               "Header": "Bratthet",
               "Value": "28°"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Tester",
-              "Value": "1 test knyttet til snøprofilen"
             },
             {
               "Kind": 1,
@@ -187002,6 +187530,69 @@
           ]
         },
         {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Regn"
+                },
+                {
+                  "title": "Temperatur",
+                  "value": "3 °C"
+                },
+                {
+                  "title": "Vind",
+                  "value": "12 m/s fra S ↑"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "100% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Mye vær i dag. Generelt \"pissregn\" og mye vind i høyden. (Fra 400moh og opp).  Åpne elver fra Nordfjellet og skarsfjellet. Overvann på fløyvannet."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Regn"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Temperatur",
+              "Value": "3 °C"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "12 m/s fra S ↑"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "100% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Mye vær i dag. Generelt \"pissregn\" og mye vind i høyden. (Fra 400moh og opp).  Åpne elver fra Nordfjellet og skarsfjellet. Overvann på fløyvannet."
+            }
+          ]
+        },
+        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -187081,69 +187672,6 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Generelt veldig lite snø igjen nå, tenker vi nå har noe som ligner \"sammenhengende\" snødekke fra 400-500moh og opp. Under dette veldig varierende. I SV sider nesten bart. Ref bilde Nordfjellet / Tomasjord. Det er lite snø fra fjellheisen og opp til fløyvannet. Ref bilde.\nLite snø på Tromsdalstinden også."
-            }
-          ]
-        },
-        {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Regn"
-                },
-                {
-                  "title": "Temperatur",
-                  "value": "3 °C"
-                },
-                {
-                  "title": "Vind",
-                  "value": "12 m/s fra S ↑"
-                },
-                {
-                  "title": "Skydekke",
-                  "value": "100% skyer"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Mye vær i dag. Generelt \"pissregn\" og mye vind i høyden. (Fra 400moh og opp).  Åpne elver fra Nordfjellet og skarsfjellet. Overvann på fløyvannet."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Regn"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Temperatur",
-              "Value": "3 °C"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "12 m/s fra S ↑"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skydekke",
-              "Value": "100% skyer"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Mye vær i dag. Generelt \"pissregn\" og mye vind i høyden. (Fra 400moh og opp).  Åpne elver fra Nordfjellet og skarsfjellet. Overvann på fløyvannet."
             }
           ]
         },
@@ -189511,39 +190039,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Nedbørstype",
-                  "value": "Ikke nedbør"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Vindstille hele turen"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Nedbørstype",
-              "Value": "Ikke nedbør"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Vindstille hele turen"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -189603,6 +190098,39 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Generelt 5-10cm ubunden snø på normalruta opp Akselkollen, med fokksnø og/eller et fuktig delvis frosset lag under"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Vindstille hele turen"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Vindstille hele turen"
             }
           ]
         },
@@ -201450,39 +201978,6 @@
           ]
         },
         {
-          "RegistrationTID": 21,
-          "RegistrationName": "Vær",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Vind",
-                  "value": "2 m/s"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Betydelig mindre vind enn meldt, men ingen tvil om at det har blåst. Ca. 6 m/s på toppen"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Vind",
-              "Value": "2 m/s"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Betydelig mindre vind enn meldt, men ingen tvil om at det har blåst. Ca. 6 m/s på toppen"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 22,
           "RegistrationName": "Snødekke",
           "AdaptiveElements": [
@@ -201552,6 +202047,39 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Bra såle og skiføre helt fra bilveien. Fram til tregrensa ligger det opp til 30 cent løssnø, som går over til å bli mer vindpåvirka (men myk) over tregrensa."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Vind",
+                  "value": "2 m/s"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Betydelig mindre vind enn meldt, men ingen tvil om at det har blåst. Ca. 6 m/s på toppen"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "2 m/s"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Betydelig mindre vind enn meldt, men ingen tvil om at det har blåst. Ca. 6 m/s på toppen"
             }
           ]
         },
@@ -208859,6 +209387,554 @@
       "GeoHazardTID": 10,
       "SourceTID": 0,
       "DtObsTime": "2026-12-15T10:43:00+01:00",
+      "ObserverGroupID": null,
+      "ObserverGroupName": null,
+      "Anonymous": false
+    },
+    {
+      "RegId": 474258,
+      "ExternalReferenceId": "d4ca063f-a98c-46d3-8179-d40b1995d278",
+      "GeoHazardName": "Snø",
+      "DtRegTime": "2026-12-16T12:34:39+01:00",
+      "DtChangeTime": "2026-12-16T12:34:39+01:00",
+      "SourceName": "Ikke gitt",
+      "Observer": {
+        "NickName": "MariusAA",
+        "ObserverID": 58357,
+        "CompetenceLevelTID": 0,
+        "CompetenceLevelName": "Ukjent"
+      },
+      "ObsLocation": {
+        "ForecastRegionTID": 3010,
+        "ForecastRegionName": "Lyngen",
+        "Height": 703,
+        "MunicipalName": "Lyngen",
+        "MunicipalNo": "5536",
+        "CountryId": 578,
+        "CountryName": "Norge",
+        "UTMSourceName": "Klikk i kart i regObs-app",
+        "Title": "Lyngen / Lyngen",
+        "ObsLocationID": 304037,
+        "LocationName": null,
+        "LocationDescription": "Lyngen",
+        "Latitude": 69.82146750445685,
+        "Longitude": 20.113062858581532,
+        "UTMSourceTID": 35,
+        "Uncertainty": null
+      },
+      "Attachments": [
+        {
+          "AttachmentId": 546452,
+          "GeoHazardName": "Snø",
+          "RegistrationName": "Faretegn",
+          "UrlFormats": {
+            "Original": "https://api.regobs.no/Attachments/Original/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+            "Large": "https://api.regobs.no/Attachments/Large/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+            "Medium": "https://api.regobs.no/Attachments/Medium/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+            "Raw": "https://api.regobs.no/Attachments/Raw/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+            "Thumbnail": "https://api.regobs.no/Attachments/Thumbnail/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg"
+          },
+          "Url": "https://api.regobs.no/Attachments/Original/274f7292-2ff5-473a-85e3-0b0ad46f968e.jpg",
+          "Photographer": null,
+          "Copyright": "MariusAA",
+          "Aspect": null,
+          "GeoHazardTID": 10,
+          "RegistrationTID": 13,
+          "Comment": null,
+          "AttachmentMimeType": "image/jpeg",
+          "IsMainAttachment": false
+        },
+        {
+          "AttachmentId": 546453,
+          "GeoHazardName": "Snø",
+          "RegistrationName": "Faretegn",
+          "UrlFormats": {
+            "Original": "https://api.regobs.no/Attachments/Original/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+            "Large": "https://api.regobs.no/Attachments/Large/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+            "Medium": "https://api.regobs.no/Attachments/Medium/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+            "Raw": "https://api.regobs.no/Attachments/Raw/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+            "Thumbnail": "https://api.regobs.no/Attachments/Thumbnail/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg"
+          },
+          "Url": "https://api.regobs.no/Attachments/Original/b8db1877-83a5-48b8-9e82-b8f2102a5ced.jpg",
+          "Photographer": null,
+          "Copyright": "MariusAA",
+          "Aspect": null,
+          "GeoHazardTID": 10,
+          "RegistrationTID": 13,
+          "Comment": null,
+          "AttachmentMimeType": "image/jpeg",
+          "IsMainAttachment": false
+        }
+      ],
+      "AvalancheActivityObs2": [],
+      "AvalancheEvalProblem2": [],
+      "AvalancheEvaluation3": null,
+      "AvalancheObs": null,
+      "CompressionTest": [],
+      "DangerObs": [
+        {
+          "GeoHazardName": "Snø",
+          "DangerSignName": "Skytende sprekker",
+          "GeoHazardTID": 10,
+          "DangerSignTID": 14,
+          "Comment": "Område: Generelt på fjellet. Beskrivelse: Veldig hardt generelt på hele veien opp mot Bjørndalstind."
+        }
+      ],
+      "GeneralObservation": {
+        "GeoHazardName": "Snø",
+        "Urls": [],
+        "GeoHazardTID": 10,
+        "ObsComment": "Gjennomslagsføre hele veien og veldig lokale lommer med mykere snø. Vanskelig og krevende skiføre. \nVinden har gjort det meste til har skare eller fokksnø.",
+        "ObsHeader": null,
+        "Comment": null
+      },
+      "IceCoverObs": null,
+      "IceThickness": null,
+      "Incident": null,
+      "LandSlideObs": null,
+      "SnowProfile2": null,
+      "SnowSurfaceObservation": null,
+      "WeatherObservation": null,
+      "WaterLevel2": null,
+      "DamageObs": [],
+      "Summaries": [
+        {
+          "RegistrationTID": 13,
+          "RegistrationName": "Faretegn",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Type",
+                  "value": "Skytende sprekker"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Område: Generelt på fjellet. Beskrivelse: Veldig hardt generelt på hele veien opp mot Bjørndalstind."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Type",
+              "Value": "Skytende sprekker"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Område: Generelt på fjellet. Beskrivelse: Veldig hardt generelt på hele veien opp mot Bjørndalstind."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 10,
+          "RegistrationName": "Notater",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Tekst",
+                  "value": "Gjennomslagsføre hele veien og veldig lokale lommer med mykere snø. Vanskelig og krevende skiføre. \nVinden har gjort det meste til har skare eller fokksnø."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Tekst",
+              "Value": "Gjennomslagsføre hele veien og veldig lokale lommer med mykere snø. Vanskelig og krevende skiføre. \nVinden har gjort det meste til har skare eller fokksnø."
+            }
+          ]
+        }
+      ],
+      "AttachmentSummaries": [
+        {
+          "RegistrationTID": 12,
+          "RegistrationName": "Bilde",
+          "AdaptiveElements": [],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Av",
+              "Value": "Faretegn"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Copyright",
+              "Value": "MariusAA"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 12,
+          "RegistrationName": "Bilde",
+          "AdaptiveElements": [],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Av",
+              "Value": "Faretegn"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Copyright",
+              "Value": "MariusAA"
+            }
+          ]
+        }
+      ],
+      "SnowProfile": null,
+      "AvalancheEvaluation": null,
+      "AvalancheActivityObs": null,
+      "AvalancheDangerObs": [],
+      "AvalancheEvalProblem": [],
+      "AvalancheEvaluation2": null,
+      "SnowCoverObs": null,
+      "WaterLevel": null,
+      "GeoHazardTID": 10,
+      "SourceTID": 0,
+      "DtObsTime": "2026-12-16T12:30:21+01:00",
+      "ObserverGroupID": null,
+      "ObserverGroupName": null,
+      "Anonymous": false
+    },
+    {
+      "RegId": 474286,
+      "ExternalReferenceId": "a62b32c6-65b9-4e96-8e7a-29bb46ef52e3",
+      "GeoHazardName": "Snø",
+      "DtRegTime": "2026-12-16T16:05:18+01:00",
+      "DtChangeTime": "2026-12-16T16:05:18+01:00",
+      "SourceName": "Ikke gitt",
+      "Observer": {
+        "NickName": "Arnnet",
+        "ObserverID": 3072,
+        "CompetenceLevelTID": 120,
+        "CompetenceLevelName": "***"
+      },
+      "ObsLocation": {
+        "ForecastRegionTID": 3011,
+        "ForecastRegionName": "Tromsø",
+        "Height": 852,
+        "MunicipalName": "Tromsø",
+        "MunicipalNo": "5501",
+        "CountryId": 578,
+        "CountryName": "Norge",
+        "UTMSourceName": "Klikk i kart i regObs-app",
+        "Title": "Tromsø / Tromsø",
+        "ObsLocationID": 304051,
+        "LocationName": null,
+        "LocationDescription": "Tromsø",
+        "Latitude": 69.676485,
+        "Longitude": 18.484353,
+        "UTMSourceTID": 35,
+        "Uncertainty": null
+      },
+      "Attachments": [
+        {
+          "AttachmentId": 546490,
+          "GeoHazardName": "Snø",
+          "RegistrationName": "Vær",
+          "UrlFormats": {
+            "Original": "https://api.regobs.no/Attachments/Original/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+            "Large": "https://api.regobs.no/Attachments/Large/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+            "Medium": "https://api.regobs.no/Attachments/Medium/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+            "Raw": "https://api.regobs.no/Attachments/Raw/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+            "Thumbnail": "https://api.regobs.no/Attachments/Thumbnail/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg"
+          },
+          "Url": "https://api.regobs.no/Attachments/Original/be6b5add-f377-409c-ad7e-8ffe5fa71c17.jpg",
+          "Photographer": null,
+          "Copyright": "Arnnet",
+          "Aspect": null,
+          "GeoHazardTID": 10,
+          "RegistrationTID": 21,
+          "Comment": null,
+          "AttachmentMimeType": "image/jpeg",
+          "IsMainAttachment": false
+        }
+      ],
+      "AvalancheActivityObs2": [
+        {
+          "EstimatedNumName": "Ingen skredaktivitet",
+          "ExposedHeightComboName": "Ikke gitt",
+          "AvalancheExtName": "Ikke gitt",
+          "AvalCauseName": "Ikke gitt",
+          "AvalTriggerSimpleName": "Ikke gitt",
+          "DestructiveSizeName": "Ikke gitt",
+          "AvalPropagationName": "Ikke gitt",
+          "EstimatedNumTID": 1,
+          "DtStart": "2026-12-16T00:00:00+01:00",
+          "DtEnd": "2026-12-16T23:59:00+01:00",
+          "ValidExposition": null,
+          "ExposedHeight1": null,
+          "ExposedHeight2": null,
+          "ExposedHeightComboTID": 0,
+          "AvalancheExtTID": 0,
+          "AvalCauseTID": 0,
+          "AvalTriggerSimpleTID": 0,
+          "DestructiveSizeTID": 0,
+          "AvalPropagationTID": 0,
+          "Comment": null
+        }
+      ],
+      "AvalancheEvalProblem2": [],
+      "AvalancheEvaluation3": null,
+      "AvalancheObs": null,
+      "CompressionTest": [],
+      "DangerObs": [
+        {
+          "GeoHazardName": "Snø",
+          "DangerSignName": "Ingen faretegn observert",
+          "GeoHazardTID": 10,
+          "DangerSignTID": 1,
+          "Comment": null
+        }
+      ],
+      "GeneralObservation": null,
+      "IceCoverObs": null,
+      "IceThickness": null,
+      "Incident": null,
+      "LandSlideObs": null,
+      "SnowProfile2": null,
+      "SnowSurfaceObservation": {
+        "SnowWindDepth24": null,
+        "SurfaceWaterContentName": "Ikke observert",
+        "SnowDriftName": "Ikke snøfokk",
+        "SnowSurfaceName": "Litt tørr løssnø (1-10cm)",
+        "SkiConditionsTID": null,
+        "SkiConditionsName": null,
+        "SurfaceRougnessTID": 0,
+        "SurfaceRougnessName": "Ikke observert",
+        "FootPenetration": null,
+        "SnowDepth": null,
+        "NewSnowDepth24": 0.02,
+        "NewSnowLine": null,
+        "SurfaceWaterContentTID": 0,
+        "SnowDriftTID": 1,
+        "SnowSurfaceTID": 103,
+        "Comment": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar.",
+        "HeightLimitLayeredSnow": null,
+        "SnowLine": null
+      },
+      "WeatherObservation": {
+        "PrecipitationName": "Ikke nedbør",
+        "WindDirectionName": "SØ",
+        "PrecipitationTID": 1,
+        "AirTemperature": null,
+        "WindSpeed": 4.0,
+        "WindDirection": 135,
+        "CloudCover": 90,
+        "Comment": "Delvis opphaldsvêr om morgon/tidleg føremiddag. Tilskyande midt på dagen."
+      },
+      "WaterLevel2": null,
+      "DamageObs": [],
+      "Summaries": [
+        {
+          "RegistrationTID": 13,
+          "RegistrationName": "Faretegn",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Type",
+                  "value": "Ingen faretegn observert"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Type",
+              "Value": "Ingen faretegn observert"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 33,
+          "RegistrationName": "Skredaktivitet",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Tid",
+                  "value": "16. des. I løpet av dagen (+01:00)"
+                },
+                {
+                  "title": "Antall, størrelse og skredutløser",
+                  "value": "Ingen skredaktivitet"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Tid",
+              "Value": "16. des. I løpet av dagen (+01:00)"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Antall, størrelse og skredutløser",
+              "Value": "Ingen skredaktivitet"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 21,
+          "RegistrationName": "Vær",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Nedbørstype",
+                  "value": "Ikke nedbør"
+                },
+                {
+                  "title": "Vind",
+                  "value": "4 m/s fra SØ ↖"
+                },
+                {
+                  "title": "Skydekke",
+                  "value": "90% skyer"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Delvis opphaldsvêr om morgon/tidleg føremiddag. Tilskyande midt på dagen."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Nedbørstype",
+              "Value": "Ikke nedbør"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Vind",
+              "Value": "4 m/s fra SØ ↖"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skydekke",
+              "Value": "90% skyer"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Delvis opphaldsvêr om morgon/tidleg føremiddag. Tilskyande midt på dagen."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Snøfokk",
+                  "value": "Ikke snøfokk"
+                },
+                {
+                  "title": "Siste døgn",
+                  "value": "2 cm"
+                },
+                {
+                  "title": "Snødekkehardhet",
+                  "value": "Litt tørr løssnø (1-10cm)"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøfokk",
+              "Value": "Ikke snøfokk"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Siste døgn",
+              "Value": "2 cm"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snødekkehardhet",
+              "Value": "Litt tørr løssnø (1-10cm)"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
+            }
+          ]
+        }
+      ],
+      "AttachmentSummaries": [
+        {
+          "RegistrationTID": 12,
+          "RegistrationName": "Bilde",
+          "AdaptiveElements": [],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Av",
+              "Value": "Vær"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Copyright",
+              "Value": "Arnnet"
+            }
+          ]
+        }
+      ],
+      "SnowProfile": null,
+      "AvalancheEvaluation": null,
+      "AvalancheActivityObs": null,
+      "AvalancheDangerObs": [],
+      "AvalancheEvalProblem": [],
+      "AvalancheEvaluation2": null,
+      "SnowCoverObs": null,
+      "WaterLevel": null,
+      "GeoHazardTID": 10,
+      "SourceTID": 0,
+      "DtObsTime": "2026-12-16T11:58:51+01:00",
       "ObserverGroupID": null,
       "ObserverGroupName": null,
       "Anonymous": false
