@@ -6,72 +6,16 @@
     3010,
     3011
   ],
-  "fetched_at": "2026-12-23T04:02:35.706045+00:00",
-  "changes_since": "2026-12-22T05:02:07.797937+00:00",
+  "fetched_at": "2026-12-23T05:03:30.317460+00:00",
+  "changes_since": "2026-12-23T04:02:35.706045+00:00",
   "count": 242,
   "changed_ids": [
-    "470601",
-    "471208",
-    "471274",
-    "471276",
-    "471366",
-    "471493",
-    "471530",
-    "471533",
-    "471538",
-    "471644",
-    "471648",
-    "471686",
-    "471688",
-    "471721",
-    "471734",
     "471735",
-    "471740",
-    "471751",
-    "471790",
-    "471849",
-    "471920",
     "471927",
-    "471956",
-    "472075",
-    "472283",
-    "472442",
-    "472575",
-    "472579",
-    "472697",
-    "472704",
-    "472708",
-    "472860",
-    "473133",
-    "473138",
-    "473201",
-    "473418",
-    "473538",
-    "473623",
-    "473634",
-    "473640",
-    "473648",
-    "473655",
-    "473667",
-    "473760",
-    "473831",
-    "473885",
-    "474035",
-    "474074",
     "474286",
-    "474425",
-    "474438",
-    "474529",
-    "474549",
     "474550",
     "474551",
-    "474651",
-    "474668",
-    "474764",
-    "474979",
-    "474991",
-    "474998",
-    "475000"
+    "474657"
   ],
   "observations": [
     {
@@ -10667,29 +10611,6 @@
           ]
         },
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Kommentar",
-                  "value": "Brytende skare over fuktige små kantkorn i skogen, skaren blir gradvis tynnere og kankornene gradvis tørrere opp mot skoggrensa og rundt 450 moh er skaren stort sett borte. Jeg opplever at snødekket fortsatt tørket ut i løpet av turen, og FC/DF under 18.12 MFcr tror jeg var tørrere på tur ned enn på tur opp. Over skoggrensa variert mellom harde tykke flak, harde tynne flak, rufle og avblåst. Veldig lite snø generelt, som forventet."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Brytende skare over fuktige små kantkorn i skogen, skaren blir gradvis tynnere og kankornene gradvis tørrere opp mot skoggrensa og rundt 450 moh er skaren stort sett borte. Jeg opplever at snødekket fortsatt tørket ut i løpet av turen, og FC/DF under 18.12 MFcr tror jeg var tørrere på tur ned enn på tur opp. Over skoggrensa variert mellom harde tykke flak, harde tynne flak, rufle og avblåst. Veldig lite snø generelt, som forventet."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -10709,6 +10630,29 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Lettskyet oppholdskvær, lett trekk fra S. -1° ved bilen, kjennes ut som en del utstråling og mulig inversjon på vann 377."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Kommentar",
+                  "value": "Brytende skare over fuktige små kantkorn i skogen, skaren blir gradvis tynnere og kankornene gradvis tørrere opp mot skoggrensa og rundt 450 moh er skaren stort sett borte. Jeg opplever at snødekket fortsatt tørket ut i løpet av turen, og FC/DF under 18.12 MFcr tror jeg var tørrere på tur ned enn på tur opp. Over skoggrensa variert mellom harde tykke flak, harde tynne flak, rufle og avblåst. Veldig lite snø generelt, som forventet."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Brytende skare over fuktige små kantkorn i skogen, skaren blir gradvis tynnere og kankornene gradvis tørrere opp mot skoggrensa og rundt 450 moh er skaren stort sett borte. Jeg opplever at snødekket fortsatt tørket ut i løpet av turen, og FC/DF under 18.12 MFcr tror jeg var tørrere på tur ned enn på tur opp. Over skoggrensa variert mellom harde tykke flak, harde tynne flak, rufle og avblåst. Veldig lite snø generelt, som forventet."
             }
           ]
         },
@@ -13021,29 +12965,6 @@
       "DamageObs": [],
       "Summaries": [
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Kommentar",
-                  "value": "Svært lite snø, ugjevn overflate"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Svært lite snø, ugjevn overflate"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -13063,6 +12984,29 @@
               "KindType": "Text",
               "Header": "Temperatur",
               "Value": "5 °C"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Kommentar",
+                  "value": "Svært lite snø, ugjevn overflate"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Svært lite snø, ugjevn overflate"
             }
           ]
         },
@@ -13381,59 +13325,6 @@
       "DamageObs": [],
       "Summaries": [
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Snøgrenser",
-                  "value": "Nysnøgrense på 450 moh"
-                },
-                {
-                  "title": "Snøfuktighet",
-                  "value": "Tørr"
-                },
-                {
-                  "title": "Skiføre",
-                  "value": "Greit"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Snøtransport i høyden. Tørrsnø og hovedsakelig myk fokksnø fra ca 500moh og oppover. Tynn MFcr og \"vårsnø\" under 400moh."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snøgrenser",
-              "Value": "Nysnøgrense på 450 moh"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snøfuktighet",
-              "Value": "Tørr"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skiføre",
-              "Value": "Greit"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Snøtransport i høyden. Tørrsnø og hovedsakelig myk fokksnø fra ca 500moh og oppover. Tynn MFcr og \"vårsnø\" under 400moh."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -13493,6 +13384,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "~ 10 m/s på toppen. Mindre og høyere skydekke enn ventet. Ingen medbør. +6 ved bilen."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Snøgrenser",
+                  "value": "Nysnøgrense på 450 moh"
+                },
+                {
+                  "title": "Snøfuktighet",
+                  "value": "Tørr"
+                },
+                {
+                  "title": "Skiføre",
+                  "value": "Greit"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Snøtransport i høyden. Tørrsnø og hovedsakelig myk fokksnø fra ca 500moh og oppover. Tynn MFcr og \"vårsnø\" under 400moh."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøgrenser",
+              "Value": "Nysnøgrense på 450 moh"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøfuktighet",
+              "Value": "Tørr"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skiføre",
+              "Value": "Greit"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Snøtransport i høyden. Tørrsnø og hovedsakelig myk fokksnø fra ca 500moh og oppover. Tynn MFcr og \"vårsnø\" under 400moh."
             }
           ]
         }
@@ -18604,59 +18548,6 @@
           ]
         },
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Snøfokk",
-                  "value": "Ikke snøfokk"
-                },
-                {
-                  "title": "Siste døgn",
-                  "value": "2 cm"
-                },
-                {
-                  "title": "Snødekkehardhet",
-                  "value": "Litt tørr løssnø (1-10cm)"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snøfokk",
-              "Value": "Ikke snøfokk"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Siste døgn",
-              "Value": "2 cm"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snødekkehardhet",
-              "Value": "Litt tørr løssnø (1-10cm)"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -18706,6 +18597,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Delvis opphaldsvêr om morgon/tidleg føremiddag. Tilskyande midt på dagen."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Snøfokk",
+                  "value": "Ikke snøfokk"
+                },
+                {
+                  "title": "Siste døgn",
+                  "value": "2 cm"
+                },
+                {
+                  "title": "Snødekkehardhet",
+                  "value": "Litt tørr løssnø (1-10cm)"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøfokk",
+              "Value": "Ikke snøfokk"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Siste døgn",
+              "Value": "2 cm"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snødekkehardhet",
+              "Value": "Litt tørr løssnø (1-10cm)"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
             }
           ]
         }
@@ -73151,7 +73095,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "1. des. I løpet av dagen (+01:00)"
+                  "value": "1. des. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -73165,7 +73109,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "1. des. I løpet av dagen (+01:00)"
+              "Value": "1. des. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -78974,7 +78918,7 @@
               "facts": [
                 {
                   "title": "Tid",
-                  "value": "29. nov. I løpet av dagen (+01:00)"
+                  "value": "29. nov. I løpet av dagen"
                 },
                 {
                   "title": "Antall, størrelse og skredutløser",
@@ -78997,7 +78941,7 @@
               "Kind": 1,
               "KindType": "Text",
               "Header": "Tid",
-              "Value": "29. nov. I løpet av dagen (+01:00)"
+              "Value": "29. nov. I løpet av dagen"
             },
             {
               "Kind": 1,
@@ -227936,59 +227880,6 @@
           ]
         },
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Snøfokk",
-                  "value": "Ikke snøfokk"
-                },
-                {
-                  "title": "Siste døgn",
-                  "value": "2 cm"
-                },
-                {
-                  "title": "Snødekkehardhet",
-                  "value": "Litt tørr løssnø (1-10cm)"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snøfokk",
-              "Value": "Ikke snøfokk"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Siste døgn",
-              "Value": "2 cm"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snødekkehardhet",
-              "Value": "Litt tørr løssnø (1-10cm)"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -228038,6 +227929,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Delvis opphaldsvêr om morgon/tidleg føremiddag. Tilskyande midt på dagen."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Snøfokk",
+                  "value": "Ikke snøfokk"
+                },
+                {
+                  "title": "Siste døgn",
+                  "value": "2 cm"
+                },
+                {
+                  "title": "Snødekkehardhet",
+                  "value": "Litt tørr løssnø (1-10cm)"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøfokk",
+              "Value": "Ikke snøfokk"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Siste døgn",
+              "Value": "2 cm"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snødekkehardhet",
+              "Value": "Litt tørr løssnø (1-10cm)"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "2-3 cm ubunden nysnø natt til i dag, på Kattfjordeidet. \nOver tregrensa har nyleg vind, frå sørleg sektor, men også lokale vindforhold, danna mjuk fokksnø i leformasjonar. Kun oppsprekking rundt skia enkelte stader. \nUnder mjukt fokksnølag/øvre 10cm ca., virka det som at omdanna, rundkorna snø, delvis hadde begynt å kante seg. Dette på bakgrunn av dårleg bindingsevne i snøen og visslande lyd (ikkje studert i lupe).\nElles delvis upåvirka snø i lune/beskytta formasjonar."
             }
           ]
         }
@@ -232981,59 +232925,6 @@
       "DamageObs": [],
       "Summaries": [
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Snøgrenser",
-                  "value": "Nysnøgrense på 450 moh"
-                },
-                {
-                  "title": "Snøfuktighet",
-                  "value": "Tørr"
-                },
-                {
-                  "title": "Skiføre",
-                  "value": "Greit"
-                },
-                {
-                  "title": "Kommentar",
-                  "value": "Snøtransport i høyden. Tørrsnø og hovedsakelig myk fokksnø fra ca 500moh og oppover. Tynn MFcr og \"vårsnø\" under 400moh."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snøgrenser",
-              "Value": "Nysnøgrense på 450 moh"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Snøfuktighet",
-              "Value": "Tørr"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Skiføre",
-              "Value": "Greit"
-            },
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Snøtransport i høyden. Tørrsnø og hovedsakelig myk fokksnø fra ca 500moh og oppover. Tynn MFcr og \"vårsnø\" under 400moh."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -233093,6 +232984,59 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "~ 10 m/s på toppen. Mindre og høyere skydekke enn ventet. Ingen medbør. +6 ved bilen."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Snøgrenser",
+                  "value": "Nysnøgrense på 450 moh"
+                },
+                {
+                  "title": "Snøfuktighet",
+                  "value": "Tørr"
+                },
+                {
+                  "title": "Skiføre",
+                  "value": "Greit"
+                },
+                {
+                  "title": "Kommentar",
+                  "value": "Snøtransport i høyden. Tørrsnø og hovedsakelig myk fokksnø fra ca 500moh og oppover. Tynn MFcr og \"vårsnø\" under 400moh."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøgrenser",
+              "Value": "Nysnøgrense på 450 moh"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Snøfuktighet",
+              "Value": "Tørr"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Skiføre",
+              "Value": "Greit"
+            },
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Snøtransport i høyden. Tørrsnø og hovedsakelig myk fokksnø fra ca 500moh og oppover. Tynn MFcr og \"vårsnø\" under 400moh."
             }
           ]
         }
@@ -233461,29 +233405,6 @@
       "DamageObs": [],
       "Summaries": [
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Kommentar",
-                  "value": "Svært lite snø, ugjevn overflate"
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Svært lite snø, ugjevn overflate"
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -233503,6 +233424,29 @@
               "KindType": "Text",
               "Header": "Temperatur",
               "Value": "5 °C"
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Kommentar",
+                  "value": "Svært lite snø, ugjevn overflate"
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Svært lite snø, ugjevn overflate"
             }
           ]
         },
@@ -238617,29 +238561,6 @@
           ]
         },
         {
-          "RegistrationTID": 22,
-          "RegistrationName": "Snødekke",
-          "AdaptiveElements": [
-            {
-              "type": "FactSet",
-              "facts": [
-                {
-                  "title": "Kommentar",
-                  "value": "Brytende skare over fuktige små kantkorn i skogen, skaren blir gradvis tynnere og kankornene gradvis tørrere opp mot skoggrensa og rundt 450 moh er skaren stort sett borte. Jeg opplever at snødekket fortsatt tørket ut i løpet av turen, og FC/DF under 18.12 MFcr tror jeg var tørrere på tur ned enn på tur opp. Over skoggrensa variert mellom harde tykke flak, harde tynne flak, rufle og avblåst. Veldig lite snø generelt, som forventet."
-                }
-              ]
-            }
-          ],
-          "Summaries": [
-            {
-              "Kind": 1,
-              "KindType": "Text",
-              "Header": "Kommentar",
-              "Value": "Brytende skare over fuktige små kantkorn i skogen, skaren blir gradvis tynnere og kankornene gradvis tørrere opp mot skoggrensa og rundt 450 moh er skaren stort sett borte. Jeg opplever at snødekket fortsatt tørket ut i løpet av turen, og FC/DF under 18.12 MFcr tror jeg var tørrere på tur ned enn på tur opp. Over skoggrensa variert mellom harde tykke flak, harde tynne flak, rufle og avblåst. Veldig lite snø generelt, som forventet."
-            }
-          ]
-        },
-        {
           "RegistrationTID": 21,
           "RegistrationName": "Vær",
           "AdaptiveElements": [
@@ -238659,6 +238580,29 @@
               "KindType": "Text",
               "Header": "Kommentar",
               "Value": "Lettskyet oppholdskvær, lett trekk fra S. -1° ved bilen, kjennes ut som en del utstråling og mulig inversjon på vann 377."
+            }
+          ]
+        },
+        {
+          "RegistrationTID": 22,
+          "RegistrationName": "Snødekke",
+          "AdaptiveElements": [
+            {
+              "type": "FactSet",
+              "facts": [
+                {
+                  "title": "Kommentar",
+                  "value": "Brytende skare over fuktige små kantkorn i skogen, skaren blir gradvis tynnere og kankornene gradvis tørrere opp mot skoggrensa og rundt 450 moh er skaren stort sett borte. Jeg opplever at snødekket fortsatt tørket ut i løpet av turen, og FC/DF under 18.12 MFcr tror jeg var tørrere på tur ned enn på tur opp. Over skoggrensa variert mellom harde tykke flak, harde tynne flak, rufle og avblåst. Veldig lite snø generelt, som forventet."
+                }
+              ]
+            }
+          ],
+          "Summaries": [
+            {
+              "Kind": 1,
+              "KindType": "Text",
+              "Header": "Kommentar",
+              "Value": "Brytende skare over fuktige små kantkorn i skogen, skaren blir gradvis tynnere og kankornene gradvis tørrere opp mot skoggrensa og rundt 450 moh er skaren stort sett borte. Jeg opplever at snødekket fortsatt tørket ut i løpet av turen, og FC/DF under 18.12 MFcr tror jeg var tørrere på tur ned enn på tur opp. Over skoggrensa variert mellom harde tykke flak, harde tynne flak, rufle og avblåst. Veldig lite snø generelt, som forventet."
             }
           ]
         },
